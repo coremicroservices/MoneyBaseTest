@@ -1,0 +1,6 @@
+@MoneyBaseTest_HostAddress = http://localhost:5282
+
+GET {{MoneyBaseTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
